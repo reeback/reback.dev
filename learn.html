@@ -58,14 +58,24 @@
       func _ready() -> void: <em>#jeden raz</em><br />
       print("Hello, World!")<br /><br />
       func _process(delta: float) -> void: <em>#co 1/60 sekundy</em><br />
-      print("Hello, 1")<br /><br />
+      print("Hello, 1")<br />
+    </p>
 
-      <br />
-      var speed = 200 <em>#prędkość</em><br />
-      _ready() -> void: <em>#jeden raz</em><br />
-      print("Czesc") func_process(delta: float) -> void:<em>#co 1/60 sekundy</em
-      ><br />
-      print("1")
+    <h3>Input Map</h3>
+    <img src="images/godot/inputMap.png" />
+    <p>
+      <b>Add New Action</b><br />
+      move_right > D [Rigth]<br />
+      move_left > A [Left]<br />
+      move_up > W [Up]<br />
+      move_down > S [Down]<br />
+    </p>
+
+    <img src="images/godot/characterBody2DInput.png" />
+    <p>
+      <b>func _physics_process(_delta: float) -> void:</b><br />
+      if Input.is_action_pressed("move_right"):<br />
+      direction.x = 1<br />
     </p>
   </body>
   <script src="/js/javascript.js"></script>
